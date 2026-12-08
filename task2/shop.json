@@ -1,0 +1,51 @@
+[
+  {
+    "id": "1",
+    "title": "Painting",
+    "vendor_code": "111",
+    "description": "painter: Karel Gott",
+    "price": 15000,
+    "img": "painting.jpg"
+  },
+  {
+    "id": "2",
+    "title": "T-shirt",
+    "vendor_code": "222",
+    "description": "silkscreen printing",
+    "price": 800,
+    "img": "t-shirt.jpg"
+  },
+  {
+    "id": "3",
+    "title": "Book",
+    "vendor_code": "333",
+    "description": "biography of Karel Gott",
+    "price": 1000,
+    "img": "book.jpg"
+  },
+  {
+    "id": "4",
+    "title": "Disk",
+    "vendor_code": "444e",
+    "description": "album: Встречай весну",
+    "price": 1200,
+    "img": "disk.jpg"
+  }
+  ,
+  {
+    "id": "plastinka",
+    "title": "Plastinka",
+    "vendor_code": "4445e",
+    "description": "selected songs",
+    "price": 1000,
+    "img": "plastinka_1.jpg"
+  },
+  {
+    "id": "6",
+    "title": "Magazine",
+    "vendor_code": "4446e",
+    "description": "Polish magazine",
+    "price": 400,
+    "img": "magazine.jpg"
+  }
+]

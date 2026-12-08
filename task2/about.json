@@ -1,0 +1,34 @@
+{
+    "programme": {
+        "title": "ОП Филология",
+        "description": "Образовательная программа «Филология» предлагает своим студентам уникальную возможность не только овладеть тремя современными европейскими языками, но и получить фундаментальные знания в области литературоведения. Ссылка на сайт образовательной программы:",
+        "programme_url": "https://www.hse.ru/ba/philology/"
+    },
+    "people": [
+        {
+            "role": "Студентка образовательной программы",
+            "name": "Жукова Василиса Алексеевна",
+            "photo": "me.jpg",
+            "alt": "Фото студентки",
+            "email": "vaalzhukova@edu.hse.ru",
+            "site_1_url": "https://zhukvasya7-lgtm.github.io/Task-1-web-programming-basics/task1/main",
+            "site_2_url": "https://zhukvasya7-lgtm.github.io/Task-2-web-programming-basics/task2/main"
+        },
+        {
+            "role": "Руководитель образовательной программы",
+            "name": "Волконская Мария Андреевна",
+            "photo": "program_director.jpg",
+            "alt": "Фото руководителя",
+            "email": "mvolkonskaya@hse.ru",
+            "site_3_url": "https://www.hse.ru/org/persons/99241561/"
+        },
+        {
+            "role": "Менеджер образовательной программы",
+            "name": "Круглова Мария-Ангелина Павловна",
+            "photo": "manager.jpg",
+            "alt": "Фото менеджера",
+            "email": "mpkruglova@hse.ru",
+            "site_4_url": "https://www.hse.ru/org/persons/510329314/"
+        }
+    ]
+}

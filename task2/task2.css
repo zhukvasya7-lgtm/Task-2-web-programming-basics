@@ -1,0 +1,252 @@
+        :root {
+            color-scheme: dark;
+            --gold: #e5c46a;
+            --text: #f7f5ef;
+            --muted: #c5c1b7;
+            --panel: rgba(20, 19, 16, 0.88);
+            --line: rgba(255, 255, 255, 0.12);
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+    min-height: 100vh;
+    margin: 0;
+    padding: 24px;
+    color: var(--text);
+    font-family: Arial, sans-serif;
+    background:
+        linear-gradient(rgba(10, 10, 10, 0.55), rgba(10, 10, 10, 0.78)),
+        url("karel.jpg") center / cover fixed;
+            font-size: 18px;
+    line-height: 1.8;
+}
+
+        header {
+            margin-bottom: 26px;
+            text-align: center;
+        }
+
+        main {
+            width: min(1000px, calc(100% - 32px));
+            margin: 42px auto;
+        }
+
+
+
+        h1 {
+            margin: 0 0 14px;
+            padding: 20px;
+            color: var(--gold);
+            font-size: clamp(2rem, 5vw, 3.2rem);
+            font-weight: bold;
+            border: 2px solid darkgoldenrod;
+            border-radius: 16px;
+            background-image:
+    linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url("kar.jpg");
+  background-size: cover;
+            text-shadow:
+    -1px -1px 0 #000000,
+     1px -1px 0 #000000,
+    -1px  1px 0 #000000,
+     1px  1px 0 #000000
+        }
+
+       p{
+           color: goldenrod;
+       }
+
+        h2 {
+            margin: 0 0 20px;
+            color: var(--gold);
+            font-size: 1.6rem;
+        }
+
+
+        .navbar {
+    padding: 10px 16px;
+    color: var(--gold);
+    font-weight: bold;
+    font-size: clamp(1.1rem, 2.2vw, 1.8rem); /* Адаптивный размер шрифта */
+    border: 2px solid darkgoldenrod;
+    border-radius: 50px;
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+        url("kar.jpg");
+    background-size: cover;
+    text-shadow:
+        -1px -1px 0 #000000,
+         1px -1px 0 #000000,
+        -1px  1px 0 #000000,
+         1px  1px 0 #000000;
+}
+
+.navbar-nav {
+    text-align: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+        .people-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+}
+
+.people-table th,
+.people-table td {
+    padding: 16px;
+    text-align: left;
+    vertical-align: top;
+    border-bottom: 1px solid var(--line);
+}
+
+.people-table th {
+    color: var(--gold);
+    background: rgba(255, 255, 255, 0.06);
+}
+
+.people-table tr:last-child td {
+    border-bottom: none;
+}
+
+.people-table img {
+    display: block;
+    width: 100px;
+    height: 75px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.people-table h3 {
+    margin: 0;
+    color: var(--gold);
+}
+
+.people-table ul {
+    margin: 0;
+    padding-left: 20px;
+    color: var(--muted);
+    line-height: 1.5;
+}
+
+.people-table li + li {
+    margin-top: 8px;
+}
+
+ul.krtek {
+  list-style: none;
+  padding-left: 0;
+}
+
+ul.krtek li {
+  position: relative;
+  padding-left: 24px;
+}
+
+ul.krtek li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 16px;
+  height: 16px;
+    border-radius: 20px;
+  background: url("krtek.jpg") center / contain no-repeat;
+}
+
+nav.navbar-dark .navbar-nav .nav-link.active {
+    color: gold;
+}
+
+
+.card-body {
+    color: goldenrod;
+}
+
+.about{
+    color: #473507;
+    background-color: #9ba19e;
+    border-radius: 34px;
+    text-align: center;
+    border: 3px solid;
+    border-color: darkgoldenrod;
+}
+
+/* Сетка для карточек из JSON */
+#node_for_insert {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+    gap: 24px;
+}
+
+/* Сама карточка участника */
+#node_for_insert li {
+    background: var(--panel);
+    border: 2px solid darkgoldenrod;
+    border-radius: 16px;
+    padding: 24px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+
+/* Фотография в карточке */
+#node_for_insert li img {
+    width: 140px;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 12px;
+    border: 2px solid darkgoldenrod;
+    margin-bottom: 18px;
+}
+
+/* Роль (Студентка, Руководитель, Менеджер) */
+#node_for_insert li h4 {
+    color: var(--muted);
+    font-size: 0.95rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin: 0 0 8px;
+}
+
+/* ФИО */
+#node_for_insert li p {
+    color: var(--gold);
+    font-size: 1.2rem;
+    font-weight: bold;
+    line-height: 1.4;
+    margin: 0 0 18px;
+}
+
+/* Ссылки и email внутри карточки */
+#node_for_insert li a {
+    display: block;
+    width: 100%;
+    padding: 8px 12px;
+    margin-top: 8px;
+    color: var(--text);
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 0.95rem;
+    word-break: break-all;
+    transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
